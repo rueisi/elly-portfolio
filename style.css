@@ -1,17 +1,15 @@
 :root {
-  /* 莫蘭迪粉綠撞色核心色票 */
   --concrete: #D2D1CC;
   --mauve-morn: #E9CBCD;
   --minstrel-rose: #C99595;
   --dingy-note: #E6F0A7;
   --pretty-maiden: #829054;
+  --frame-line: rgba(138, 128, 114, 0.55);
 
-  /* 衍生背景與文字色 */
   --bg-cream: #F7F5F0;
-  --card-white: #FCFBF9;
+  --card-white: rgba(252, 251, 249, 0.88);
   --text-dark: #2E3324;
   --text-muted: #5F6356;
-  --border-line: #829054;
 }
 
 html {
@@ -25,81 +23,119 @@ html {
 }
 
 body {
-  font-family: 'Noto Sans TC', sans-serif;
+  font-family: 'LXGW WenKai TC', 'Noto Sans TC', sans-serif;
   background-color: var(--bg-cream);
+  background-image:
+    radial-gradient(circle at 12% 16%, rgba(233, 203, 205, 0.36) 0%, transparent 42%),
+    radial-gradient(circle at 88% 22%, rgba(230, 240, 167, 0.34) 0%, transparent 40%),
+    radial-gradient(circle at 75% 78%, rgba(201, 149, 149, 0.22) 0%, transparent 45%);
   color: var(--text-dark);
-  line-height: 1.7;
+  line-height: 1.75;
   font-weight: 400;
+  position: relative;
 }
 
-/* 導覽列 */
+/* 導覽列（毛玻璃＋柔和邊框） */
 .navbar {
   position: sticky;
   top: 0;
-  background: rgba(247, 245, 240, 0.92);
-  backdrop-filter: blur(8px);
+  background: rgba(247, 245, 240, 0.78);
+  backdrop-filter: blur(12px);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 1.1rem 8%;
-  border-bottom: 1px solid rgba(130, 144, 84, 0.35);
+  padding: 1.05rem 8%;
+  border-bottom: 1px solid rgba(130, 144, 84, 0.28);
   z-index: 100;
 }
 
 .logo {
   font-family: 'Cormorant Garamond', serif;
-  font-size: 1.35rem;
+  font-size: 1.38rem;
   font-weight: 600;
-  letter-spacing: 1px;
+  letter-spacing: 0.8px;
   color: var(--text-dark);
+}
+
+.logo-script {
+  font-family: 'Great Vibes', cursive;
+  font-size: 1.45rem;
+  color: var(--minstrel-rose);
+  font-weight: 400;
+  margin-left: 2px;
 }
 
 .navbar nav a {
   text-decoration: none;
   color: var(--text-dark);
   margin-left: 1.8rem;
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   letter-spacing: 1.8px;
-  transition: color 0.25s;
+  padding: 0.25rem 0.1rem;
+  border-bottom: 1px solid transparent;
+  transition: color 0.25s, border-color 0.25s;
 }
 
 .navbar nav a:hover {
   color: var(--minstrel-rose);
+  border-bottom-color: var(--minstrel-rose);
 }
 
 .container {
-  max-width: 980px;
+  max-width: 1020px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
 
 /* 雜誌風標題與草寫強調 */
+.eyebrow-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 0.65rem;
+}
+
 .eyebrow {
   font-size: 0.72rem;
-  letter-spacing: 2.5px;
+  letter-spacing: 2.4px;
   color: var(--pretty-maiden);
   font-weight: 600;
-  margin-bottom: 0.5rem;
+}
+
+.pill-badge {
+  font-size: 0.7rem;
+  letter-spacing: 1.4px;
+  padding: 0.18rem 0.7rem;
+  border-radius: 999px;
+  background-color: rgba(233, 203, 205, 0.5);
+  border: 1px solid rgba(201, 149, 149, 0.65);
+  color: var(--text-dark);
 }
 
 h1, h2 {
   font-family: 'Cormorant Garamond', serif;
   font-weight: 500;
-  line-height: 1.2;
+  line-height: 1.18;
 }
 
 .script-accent {
   font-family: 'Great Vibes', cursive;
-  font-size: 1.35em;
+  font-size: 1.38em;
   color: var(--minstrel-rose);
   font-weight: 400;
   padding: 0 4px;
 }
 
-/* Hero 個人資訊區 */
+.section-sub {
+  margin-top: 0.5rem;
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+/* Hero 個人資訊區（花朵拼貼感＋柔和圓角卡片） */
 .hero-wrapper {
-  padding: 4.5rem 0;
-  background: linear-gradient(180deg, rgba(210, 209, 204, 0.35) 0%, var(--bg-cream) 100%);
+  padding: 4.2rem 0 4rem;
 }
 
 .hero {
@@ -110,68 +146,116 @@ h1, h2 {
 }
 
 .hero-text h1 {
-  font-size: 2.9rem;
-  margin-bottom: 0.8rem;
+  font-size: 2.95rem;
+  margin-bottom: 0.85rem;
 }
 
 .intro-name {
   font-weight: 500;
   color: var(--pretty-maiden);
-  margin-bottom: 0.8rem;
+  margin-bottom: 0.75rem;
   font-size: 1rem;
 }
 
 .bio {
   color: var(--text-muted);
-  max-width: 520px;
-  margin-bottom: 2rem;
-  font-size: 0.95rem;
+  max-width: 540px;
+  margin-bottom: 1.4rem;
+  font-size: 0.94rem;
 }
 
-/* 橢圓雜誌裁切頭像框 */
+/* 參考圖風格的柔和引言卡 */
+.quote-note {
+  max-width: 520px;
+  background-color: rgba(233, 203, 205, 0.32);
+  border: 1px solid rgba(201, 149, 149, 0.55);
+  border-radius: 18px;
+  padding: 0.9rem 1.25rem;
+  margin-bottom: 1.8rem;
+  font-size: 0.88rem;
+  color: var(--text-dark);
+  position: relative;
+}
+
+.quote-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.5rem;
+  color: var(--minstrel-rose);
+  line-height: 1;
+  margin-right: 0.25rem;
+  vertical-align: -0.15rem;
+}
+
+/* 有機圓潤花瓣／鵝卵石相框 */
 .hero-img-frame {
   position: relative;
   flex-shrink: 0;
 }
 
-.oval-frame {
-  width: 210px;
-  height: 270px;
-  border-radius: 50%;
-  border: 1px solid var(--pretty-maiden);
-  padding: 10px;
-  background-color: var(--mauve-morn);
-  overflow: hidden;
+.organic-outer {
+  width: 256px;
+  height: 300px;
+  border-radius: 58% 42% 48% 52% / 46% 54% 46% 54%;
+  border: 1px solid var(--frame-line);
+  padding: 7px;
+  background: rgba(252, 251, 249, 0.45);
   display: flex;
   align-items: center;
   justify-content: center;
 }
 
-.oval-frame img {
+.organic-frame {
+  width: 100%;
+  height: 100%;
+  border-radius: 56% 44% 46% 54% / 48% 52% 48% 52%;
+  border: 1px solid rgba(138, 128, 114, 0.35);
+  overflow: hidden;
+  background-color: var(--bg-cream);
+}
+
+.organic-frame img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  border-radius: 50%;
-  background: var(--card-white);
+  object-position: 38% 18%;
+  display: block;
+}
+
+.mini-petal-frame {
+  position: absolute;
+  bottom: 12px;
+  right: -12px;
+  width: 54px;
+  height: 54px;
+  border-radius: 45% 55% 60% 40% / 50% 45% 55% 50%;
+  background-color: var(--dingy-note);
+  border: 1px solid rgba(130, 144, 84, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--pretty-maiden);
+  font-size: 1.25rem;
+  box-shadow: 0 6px 16px rgba(46, 51, 36, 0.08);
 }
 
 .sparkle {
   position: absolute;
-  color: var(--pretty-maiden);
-  font-size: 1.2rem;
+  color: var(--minstrel-rose);
+  font-size: 1.15rem;
 }
 
 .sparkle.top-right {
-  top: 8px;
-  right: 8px;
+  top: 2px;
+  right: 4px;
 }
 
 .sparkle.bottom-left {
-  bottom: 12px;
-  left: 6px;
+  bottom: 10px;
+  left: -4px;
+  color: var(--pretty-maiden);
 }
 
-/* 膠囊按鈕 (Pill Buttons) */
+/* 膠囊按鈕 */
 .contact-links {
   display: flex;
   flex-wrap: wrap;
@@ -180,7 +264,7 @@ h1, h2 {
 
 .btn {
   display: inline-block;
-  padding: 0.65rem 1.5rem;
+  padding: 0.65rem 1.55rem;
   border-radius: 999px;
   font-size: 0.78rem;
   letter-spacing: 1.5px;
@@ -200,7 +284,7 @@ h1, h2 {
 }
 
 .btn-outline {
-  background: transparent;
+  background: rgba(252, 251, 249, 0.65);
   color: var(--text-dark);
   border: 1px solid var(--pretty-maiden);
 }
@@ -212,18 +296,19 @@ h1, h2 {
 
 /* 橫幅分隔帶 */
 .accent-banner {
-  background-color: var(--concrete);
-  padding: 1.1rem 1rem;
+  background-color: rgba(210, 209, 204, 0.65);
+  backdrop-filter: blur(6px);
+  padding: 1.05rem 1rem;
   text-align: center;
-  font-size: 0.78rem;
-  letter-spacing: 2px;
+  font-size: 0.76rem;
+  letter-spacing: 1.8px;
   color: var(--text-dark);
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
-  gap: 1.2rem;
-  border-top: 1px solid rgba(130, 144, 84, 0.25);
-  border-bottom: 1px solid rgba(130, 144, 84, 0.25);
+  gap: 1.1rem;
+  border-top: 1px solid rgba(130, 144, 84, 0.28);
+  border-bottom: 1px solid rgba(130, 144, 84, 0.28);
 }
 
 /* 通用區塊 */
@@ -232,9 +317,9 @@ h1, h2 {
 }
 
 .section-mauve {
-  background-color: rgba(233, 203, 205, 0.35);
-  border-top: 1px solid rgba(201, 149, 149, 0.4);
-  border-bottom: 1px solid rgba(201, 149, 149, 0.4);
+  background: linear-gradient(180deg, rgba(233, 203, 205, 0.34) 0%, rgba(233, 203, 205, 0.2) 100%);
+  border-top: 1px solid rgba(201, 149, 149, 0.38);
+  border-bottom: 1px solid rgba(201, 149, 149, 0.38);
 }
 
 .section-header {
@@ -243,24 +328,30 @@ h1, h2 {
 }
 
 .section-header h2 {
-  font-size: 2.2rem;
+  font-size: 2.25rem;
 }
 
 /* 技能標籤雲 */
 .skills-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
   gap: 1.1rem;
 }
 
 .skill-tag {
   background-color: var(--card-white);
-  padding: 1rem 1.4rem;
+  padding: 0.95rem 1.4rem;
+  min-height: 56px;
   border-radius: 999px;
   border: 1px solid rgba(130, 144, 84, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
   text-align: center;
-  font-size: 0.92rem;
-  transition: transform 0.25s ease, background-color 0.25s ease;
+  font-size: 0.9rem;
+  line-height: 1.45;
+  box-shadow: 0 4px 14px rgba(46, 51, 36, 0.03);
+  transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .skill-tag:hover {
@@ -280,6 +371,10 @@ h1, h2 {
 .timeline-item {
   position: relative;
   margin-bottom: 2.2rem;
+  background-color: rgba(252, 251, 249, 0.62);
+  border: 1px solid rgba(138, 128, 114, 0.25);
+  border-radius: 16px;
+  padding: 1.15rem 1.35rem;
 }
 
 .timeline-item:last-child {
@@ -287,26 +382,31 @@ h1, h2 {
 }
 
 .timeline-item::before {
-  content: "✦";
+  content: "✿";
   position: absolute;
-  left: -2.42rem;
-  top: 0;
-  color: var(--pretty-maiden);
-  background: var(--bg-cream);
-  padding: 2px 0;
+  left: -2.48rem;
+  top: 1.1rem;
+  color: var(--minstrel-rose);
+  background: #F4E8E9;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   font-size: 0.85rem;
 }
 
 .date {
-  font-size: 0.75rem;
+  font-size: 0.74rem;
   letter-spacing: 1.8px;
   color: var(--pretty-maiden);
   font-weight: 600;
 }
 
 .timeline-item h3 {
-  margin: 0.25rem 0 0.4rem;
-  font-size: 1.1rem;
+  margin: 0.25rem 0 0.45rem;
+  font-size: 1.12rem;
   font-weight: 500;
 }
 
@@ -315,28 +415,68 @@ h1, h2 {
   font-size: 0.92rem;
 }
 
-/* 經歷與作品集附圖樣式 */
-.cert-gallery {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: 0.9rem;
+/* 拱門相框四欄式圖集（滿版） */
+.arch-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-top: 3rem;
 }
 
-.cert-gallery .item-img {
-  margin-top: 0;
+.arch-card {
+  cursor: pointer;
+  text-align: left;
+  transition: transform 0.25s ease;
 }
 
-.item-img {
-  margin-top: 0.9rem;
-  max-width: 240px;
+.arch-card:hover {
+  transform: translateY(-5px);
+}
+
+.arch-outer {
+  border: 1px solid var(--frame-line);
+  border-radius: 120px 120px 14px 14px;
+  padding: 5px;
+  background-color: rgba(252, 251, 249, 0.55);
+}
+
+.arch-inner {
   width: 100%;
-  border-radius: 6px;
-  border: 1px solid rgba(130, 144, 84, 0.45);
+  aspect-ratio: 4 / 5;
+  border-radius: 114px 114px 10px 10px;
+  overflow: hidden;
+  background-color: var(--card-white);
+  border: 1px solid rgba(138, 128, 114, 0.3);
+  padding: 0;
+}
+
+.arch-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 22%;
   display: block;
 }
 
-/* 作品集卡片 */
+.arch-card figcaption {
+  margin-top: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.arch-title {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--text-dark);
+}
+
+.arch-sub {
+  font-size: 0.74rem;
+  color: var(--text-muted);
+}
+
+/* 作品集卡片（參考圖圓角視窗＋小圓點裝飾） */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -345,16 +485,41 @@ h1, h2 {
 
 .card {
   background-color: var(--card-white);
-  padding: 2rem 1.6rem;
-  border: 1px solid rgba(130, 144, 84, 0.55);
-  border-radius: 4px;
+  backdrop-filter: blur(8px);
+  padding: 1.6rem 1.55rem 1.8rem;
+  border: 1px solid rgba(130, 144, 84, 0.45);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 26px rgba(46, 51, 36, 0.04);
   transition: transform 0.25s ease, background-color 0.25s ease, border-color 0.25s ease;
 }
 
 .card:hover {
   transform: translateY(-6px);
-  background-color: rgba(230, 240, 167, 0.22);
+  background-color: rgba(230, 240, 167, 0.24);
   border-color: var(--pretty-maiden);
+}
+
+.card-top-dots {
+  display: flex;
+  gap: 0.35rem;
+  margin-bottom: 0.85rem;
+}
+
+.card-top-dots span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: rgba(201, 149, 149, 0.65);
+}
+
+.card-top-dots span:nth-child(2) {
+  background-color: rgba(130, 144, 84, 0.6);
+}
+
+.card-top-dots span:nth-child(3) {
+  background-color: rgba(210, 209, 204, 0.9);
 }
 
 .card-tag {
@@ -362,7 +527,7 @@ h1, h2 {
   letter-spacing: 2px;
   color: var(--minstrel-rose);
   font-weight: 600;
-  margin-bottom: 0.6rem;
+  margin-bottom: 0.55rem;
 }
 
 .card h3 {
@@ -377,20 +542,105 @@ h1, h2 {
   margin-bottom: 0.9rem;
 }
 
-.card p:last-child {
+.card p:last-of-type {
   color: var(--text-muted);
   font-size: 0.9rem;
+  margin-bottom: 1.2rem;
+}
+
+.card-doc-btn {
+  margin-top: auto;
+  align-self: flex-start;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.doc-pill {
+  background-color: var(--card-white);
+  color: var(--text-dark);
+  border: 1px solid rgba(130, 144, 84, 0.55);
+  border-radius: 999px;
+  padding: 0.38rem 0.95rem;
+  font-size: 0.78rem;
+  font-family: inherit;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.doc-pill:hover {
+  background-color: var(--dingy-note);
+  border-color: var(--pretty-maiden);
+}
+
+/* 燈箱樣式 */
+.lightbox {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(46, 51, 36, 0.72);
+  backdrop-filter: blur(4px);
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  z-index: 999;
+}
+
+.lightbox.open {
+  display: flex;
+}
+
+.lightbox-content {
+  position: relative;
+  background: var(--bg-cream);
+  padding: 1.5rem;
+  border-radius: 18px;
+  max-width: 540px;
+  width: 100%;
+  text-align: center;
+  border: 1px solid var(--pretty-maiden);
+}
+
+.lightbox-content img {
+  max-height: 70vh;
+  max-width: 100%;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto 0.9rem;
+}
+
+.lightbox-content p {
+  font-size: 0.9rem;
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.9rem;
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  color: var(--text-dark);
+  cursor: pointer;
 }
 
 /* 頁尾 */
 footer {
-  background-color: var(--mauve-morn);
+  background-color: rgba(233, 203, 205, 0.75);
   text-align: center;
   padding: 2rem 1rem;
   font-size: 0.8rem;
   letter-spacing: 1.2px;
   color: var(--text-dark);
   border-top: 1px solid rgba(201, 149, 149, 0.45);
+}
+
+/* 平板版響應式 (< 860px) */
+@media (max-width: 860px) {
+  .arch-gallery {
+    grid-template-columns: repeat(2, 1fr);
+  }
 }
 
 /* 手機版響應式 (< 600px) */
@@ -412,19 +662,28 @@ footer {
     gap: 2rem;
   }
 
+  .eyebrow-row {
+    justify-content: center;
+  }
+
   .hero-text h1 {
-    font-size: 2.2rem;
+    font-size: 2.25rem;
+  }
+
+  .quote-note {
+    text-align: left;
   }
 
   .contact-links {
     justify-content: center;
   }
 
-  .oval-frame {
-    width: 170px;
-    height: 220px;
+  .organic-outer {
+    width: 196px;
+    height: 244px;
   }
 
+  .arch-gallery,
   .projects-grid {
     grid-template-columns: 1fr;
   }

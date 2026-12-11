@@ -3,15 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elly Chen | Portfolio & Resume</title>
+  <title>Elly Chen | Botanical Editorial Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=LXGW+WenKai+TC:wght@300;400;700&family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="botanical-glow" aria-hidden="true"></div>
+
   <header class="navbar">
-    <div class="logo">Elly Chen Studio</div>
+    <div class="logo">Elly Chen <span class="logo-script">Botanical</span></div>
     <nav>
       <a href="#about">ABOUT</a>
       <a href="#skills">SKILLS</a>
@@ -21,23 +23,38 @@
   </header>
 
   <main>
-    <!-- 個人資訊區塊（放：自己的大頭照 me.jpg） -->
+    <!-- 個人資訊區塊（花朵拼貼＋有機圓潤相框＋引言卡） -->
     <section id="about" class="hero-wrapper">
       <div class="container hero">
         <div class="hero-text">
-          <p class="eyebrow">MEDICAL INFORMATICS & INNOVATION</p>
-          <h1>Elevating Ideas through <span class="script-accent">Gentle</span> Precision</h1>
+          <div class="eyebrow-row">
+            <span class="eyebrow">BOTANICAL EDITORIAL • MEDICAL INFORMATICS</span>
+            <span class="pill-badge">FLOWER &amp; PRECISION</span>
+          </div>
+          <h1>Growing Ideas with <span class="script-accent">Gentle</span> Precision</h1>
           <p class="intro-name">陳叡莃 Elly Chen — 輔仁大學醫學資訊與創新應用學士學位學程</p>
           <p class="bio">專注於數據分析、醫療資訊標準與前端開發的跨領域探索者，持有基礎語言設計 Python 3 專業合格人才認證，並具備大型活動公關贊助洽談與專案統籌經驗。</p>
+
+          <blockquote class="quote-note">
+            <span class="quote-mark">“</span>
+            像花朵朝向陽光般保有溫度與韌性，在理性邏輯與細膩感知之間找到自己的節奏。
+          </blockquote>
+
           <div class="contact-links">
             <a href="mailto:ellychen1122@gmail.com" class="btn btn-rose">EMAIL ME →</a>
             <a href="https://www.instagram.com/el_ly.cc/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">IG @EL_LY.CC</a>
             <a href="https://github.com/rueisi" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GITHUB</a>
           </div>
         </div>
+
         <div class="hero-img-frame">
-          <div class="oval-frame">
-            <img src="images/me.jpg" alt="Elly 個人大頭照">
+          <div class="organic-outer">
+            <div class="organic-frame">
+              <img src="images/me.jpg" alt="Elly 個人大頭照">
+            </div>
+          </div>
+          <div class="mini-petal-frame" aria-hidden="true">
+            <span>✿</span>
           </div>
           <span class="sparkle top-right">✦</span>
           <span class="sparkle bottom-left">✧</span>
@@ -45,101 +62,200 @@
       </div>
     </section>
 
-    <!-- 橫幅分隔帶 -->
+    <!-- 花朵靈感橫幅分隔帶 -->
     <div class="accent-banner">
+      <span>✿ FASCINATED BY GROWTH &amp; CRAFT</span>
+      <span>•</span>
       <span>PYTHON 3 CERTIFIED</span>
       <span>•</span>
       <span>JAVA OOP</span>
       <span>•</span>
-      <span>PR & EVENT SPONSORSHIP</span>
+      <span>PR &amp; EVENT SPONSORSHIP</span>
       <span>•</span>
       <span>UI / WEB DESIGN</span>
     </div>
 
-    <!-- 技能展示區 -->
+    <!-- 技能展示區（柔和圓角膠囊標籤雲） -->
     <section id="skills" class="section">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">CAPABILITIES & CERTIFICATION</p>
-          <h2>Core <span class="script-accent">Skills</span> & Expertise</h2>
+          <p class="eyebrow">CAPABILITIES &amp; CERTIFICATION</p>
+          <h2>Core <span class="script-accent">Skills</span> &amp; Expertise</h2>
+          <p class="section-sub">以數據與程式為根莖，以溝通、統籌與美感為綻放的枝葉。</p>
         </div>
         <div class="skills-grid">
-          <div class="skill-tag">Python 3 基礎語言設計認證 & 數據分析</div>
-          <div class="skill-tag">Java 物件導向程式設計</div>
-          <div class="skill-tag">HTML5 / CSS3 響應式網頁設計</div>
-          <div class="skill-tag">Git / GitHub 版本控制與協作</div>
-          <div class="skill-tag">企業贊助洽談 & 活動硬體場地統籌</div>
-          <div class="skill-tag">舞蹈教學編排 & 小論文研究撰寫</div>
+          <div class="skill-tag">Python 資料分析（NumPy / Pandas）</div>
+          <div class="skill-tag">Java 物件導向 &amp; 系統開發</div>
+          <div class="skill-tag">Linux CLI / 網路封包與 Git 協作</div>
+          <div class="skill-tag">醫療資訊標準（HL7 / FHIR）&amp; 統計</div>
+          <div class="skill-tag">活動公關贊助 &amp; 場地硬體統籌</div>
+          <div class="skill-tag">K-pop / 街舞編排 &amp; 專題研究</div>
         </div>
       </div>
     </section>
 
-    <!-- 工作／經歷時間軸（涵蓋國中、高二、大一，並附上對應照片與獎狀） -->
+    <!-- 工作／經歷時間軸 + 拱門相框四欄式圖集 -->
     <section id="experience" class="section section-mauve">
       <div class="container">
         <div class="section-header">
-          <p class="eyebrow">MILESTONES</p>
-          <h2>Academic & <span class="script-accent">Leadership</span> Journey</h2>
+          <p class="eyebrow">MILESTONES &amp; ARCHIVE</p>
+          <h2>Academic &amp; <span class="script-accent">Leadership</span> Journey</h2>
         </div>
+
         <div class="timeline">
           <div class="timeline-item">
             <span class="date">2026.09 — PRESENT（大一）</span>
-            <h3>輔仁大學 醫學資訊與創新應用學士學位學程 & 熱舞社</h3>
-            <p>修習 Java 物件導向程式設計、應用統計與醫療資訊標準（HL7 / FHIR），並加入輔大熱舞社持續精進街舞表現。</p>
+            <h3>輔仁大學 醫學資訊與創新應用學士學位學程 &amp; 熱舞社</h3>
+            <p>修習 Java 物件導向程式設計、應用統計與醫療資訊標準，並加入輔大熱舞社持續精進街舞表現。</p>
           </div>
+
           <div class="timeline-item">
             <span class="date">2024.09 — 2025.08（高二）</span>
-            <h3>南崁高中 韓流社（K-pop 社）公關長兼教學長</h3>
-            <p>負責社團日常舞蹈教學與排練規劃，並於暑假主導籌辦獨立成果發表會——從全額外跑商業贊助籌措經費，到表演場地接洽、燈光音響硬體配置皆獨立統籌完成；高中期間亦完成小論文專題研究。</p>
-            <img src="images/dance.jpg" alt="高二暑假韓流社獨立成果發表表演照" class="item-img">
+            <h3>南崁高中 韓流社公關長兼教學長</h3>
+            <p>負責社團日常舞蹈教學與排練規劃，並於暑假主導籌辦獨立成果發表會——從全額外跑商業贊助籌措經費，到表演場地接洽、燈光音響硬體配置皆獨立統籌完成。</p>
           </div>
+
           <div class="timeline-item">
             <span class="date">國中時期</span>
-            <h3>Python 3 專業認證 & 閩南語朗讀競賽第三名</h3>
-            <p>國中階段即通過「基礎語言設計 Python 3 專業合格人才認證」，奠定程式邏輯基礎；同時參與閩南語朗讀比賽榮獲第三名，培養穩健的舞台與口語表達能力。</p>
-            <div class="cert-gallery">
-              <img src="images/python-cert.jpg" alt="基礎語言設計 Python 3 專業合格人才認證" class="item-img">
-              <img src="images/speech-award.jpg" alt="國中閩南語朗讀第三名獎狀" class="item-img">
-            </div>
+            <h3>Python 3 專業認證、閩南語朗讀第三名 &amp; 寫信馬拉松</h3>
+            <p>國中階段通過「基礎語言設計 Python 3 專業合格人才認證」、榮獲閩南語朗讀競賽第三名，並參與國際特赦組織寫信馬拉松人權聲援行動獲頒感謝狀。</p>
           </div>
+        </div>
+
+        <div class="arch-gallery">
+          <figure class="arch-card" data-img="images/dance.jpg" data-caption="高二暑假韓流社獨立成果發表會（公關長兼教學長）">
+            <div class="arch-outer">
+              <div class="arch-inner">
+                <img src="images/dance.jpg" alt="高二暑假韓流社獨立成果發表表演照">
+              </div>
+            </div>
+            <figcaption>
+              <span class="arch-title">《高二獨立成發舞台》</span>
+              <span class="arch-sub">韓流社公關長兼教學長 • 點擊放大</span>
+            </figcaption>
+          </figure>
+
+          <figure class="arch-card" data-img="images/python-cert.jpg" data-caption="基礎語言設計 Python 3 專業合格人才認證">
+            <div class="arch-outer">
+              <div class="arch-inner">
+                <img src="images/python-cert.jpg" alt="基礎語言設計 Python 3 專業合格人才認證">
+              </div>
+            </div>
+            <figcaption>
+              <span class="arch-title">《Python 3 合格證書》</span>
+              <span class="arch-sub">專業設計人才認證 • 點擊放大</span>
+            </figcaption>
+          </figure>
+
+          <figure class="arch-card" data-img="images/speech-award.jpg" data-caption="國中閩南語朗讀競賽第三名獎狀">
+            <div class="arch-outer">
+              <div class="arch-inner">
+                <img src="images/speech-award.jpg" alt="國中閩南語朗讀競賽第三名獎狀">
+              </div>
+            </div>
+            <figcaption>
+              <span class="arch-title">《閩南語朗讀第三名》</span>
+              <span class="arch-sub">語文競賽獎狀 • 點擊放大</span>
+            </figcaption>
+          </figure>
+
+          <figure class="arch-card" data-img="images/marathon-cert.jpg" data-caption="寫信馬拉松人權聲援行動感謝狀">
+            <div class="arch-outer">
+              <div class="arch-inner">
+                <img src="images/marathon-cert.jpg" alt="寫信馬拉松人權聲援行動感謝狀">
+              </div>
+            </div>
+            <figcaption>
+              <span class="arch-title">《寫信馬拉松感謝狀》</span>
+              <span class="arch-sub">人權聲援行動 • 點擊放大</span>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <!-- 專案作品集展示 -->
+    <!-- 國高中專題與課程作品集展示 -->
     <section id="projects" class="section">
       <div class="container">
         <div class="section-header">
           <p class="eyebrow">SELECTED WORKS</p>
-          <h2>Creative & <span class="script-accent">Technical</span> Projects</h2>
+          <h2>School <span class="script-accent">Projects</span> &amp; Reports</h2>
         </div>
         <div class="projects-grid">
           <article class="card">
-            <div class="card-tag">01 / HIGH SCHOOL RESEARCH</div>
-            <h3>高中小論文專題研究</h3>
-            <p class="role">角色分工：題目發想、文獻查證與全文撰寫</p>
-            <p>從議題設定、資料蒐集到數據與論點統整，完整訓練學術寫作結構與邏輯論證能力。</p>
+            <div class="card-top-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="card-tag">01 / INFORMATION &amp; AI RESEARCH</div>
+            <h3>《詐騙升級了，你的防備也要升級！》小論文</h3>
+            <p class="role">高中資訊類小論文 • 共同撰寫與量化問卷分析</p>
+            <p>探討生成式 AI、深偽與語音詐騙演變，比較來電辨識工具並進行 91 份有效樣本問卷統計分析。</p>
+            <a href="docsai-fraud-paper.pdf" target="_blank" rel="noopener noreferrer" class="doc-pill card-doc-btn">
+              開啟小論文 PDF ↗
+            </a>
           </article>
+
           <article class="card">
-            <div class="card-tag">02 / PYTHON & JAVA</div>
-            <h3>輔大校園生活智慧助手</h3>
-            <p class="role">角色分工：獨立開發與系統架構</p>
-            <p>結合程式邏輯與 AI 應用概念，協助學生查詢學分規定、校園餐飲與天氣連動通勤路線。</p>
+            <div class="card-top-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="card-tag">02 / BIOLOGY LAB</div>
+            <h3>生物實驗「ABO 血型的鑑定」成果</h3>
+            <p class="role">生物實驗操作、顯微鏡觀察與實驗報告撰寫</p>
+            <p>利用抗 A 與抗 B 血清測試紅血球凝集反應完成血型鑑定，並以顯微鏡觀察紅血球與探討抗原抗體專一性。</p>
+            <a href="abo-blood-type.pdf" target="_blank" rel="noopener noreferrer" class="doc-pill card-doc-btn">
+              開啟實驗報告 PDF ↗
+            </a>
           </article>
+
           <article class="card">
-            <div class="card-tag">03 / JUNIOR HIGH ADVOCACY</div>
-            <h3>寫信馬拉松人權聲援行動（國中時期）</h3>
-            <p class="role">角色分工：手寫聲援信撰寫與公益倡議（獲頒感謝狀）</p>
-            <p>國中時期參與國際特赦組織寫信馬拉松活動，透過實際書寫向全球人權受迫者傳遞支持與聲援力量，獲頒活動感謝狀。</p>
-            <img src="images/marathon-cert.jpg" alt="寫信馬拉松感謝狀" class="item-img">
+            <div class="card-top-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+            <div class="card-tag">03 / LITERATURE &amp; ART</div>
+            <h3>《梵谷的向日葵》導覽與心得報告</h3>
+            <p class="role">文本解析、藝術史脈絡整理與閱讀心得撰寫</p>
+            <p>結合余光中散文《梵谷的向日葵》與梵谷生平畫作脈絡，探討其創作歷程、孤獨與堅持並撰寫心得。</p>
+            <a href="vangogh-sunflowers.pdf" target="_blank" rel="noopener noreferrer" class="doc-pill card-doc-btn">
+              開啟報告 PDF ↗
+            </a>
           </article>
         </div>
       </div>
     </section>
   </main>
 
+  <!-- 證書 / 獎狀 / 照片燈箱 -->
+  <div id="lightbox" class="lightbox" aria-hidden="true">
+    <div class="lightbox-content">
+      <button type="button" id="lightbox-close" class="lightbox-close" aria-label="關閉">✕</button>
+      <img id="lightbox-img" src="" alt="證明文件預覽">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
   <footer>
     <p>© 2026 Elly Chen • IG: @el_ly.cc • ellychen1122@gmail.com</p>
   </footer>
+
+  <script>
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const closeBtn = document.getElementById('lightbox-close');
+
+    document.querySelectorAll('.arch-card').forEach((el) => {
+      el.addEventListener('click', () => {
+        lightboxImg.src = el.dataset.img;
+        lightboxCaption.textContent = el.dataset.caption;
+        lightbox.classList.add('open');
+        lightbox.setAttribute('aria-hidden', 'false');
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.remove('open');
+      lightbox.setAttribute('aria-hidden', 'true');
+    }
+
+    closeBtn.addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  </script>
 </body>
 </html>
