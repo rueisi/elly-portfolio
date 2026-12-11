@@ -687,4 +687,71 @@ footer {
   .projects-grid {
     grid-template-columns: 1fr;
   }
+
+  .metrics-strip {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  max-width: 540px;
+  margin-bottom: 1.8rem;
+}
+
+.metric-box {
+  background-color: rgba(252, 251, 249, 0.85);
+  border: 1px solid rgba(130, 144, 84, 0.45);
+  border-radius: 16px;
+  padding: 0.75rem 0.9rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.metric-box strong {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 1.35rem;
+  color: var(--minstrel-rose);
+  font-weight: 600;
+}
+
+.metric-box span {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+.skills-bars {
+  max-width: 760px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem 1.8rem;
+}
+
+.skill-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.88rem;
+  margin-bottom: 0.4rem;
+}
+
+.skill-track {
+  width: 100%;
+  height: 9px;
+  border-radius: 999px;
+  background-color: rgba(210, 209, 204, 0.65);
+  overflow: hidden;
+  border: 1px solid rgba(138, 128, 114, 0.25);
+}
+
+.skill-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pretty-maiden), var(--minstrel-rose));
+}
+
+@media (max-width: 600px) {
+  .metrics-strip,
+  .skills-bars {
+    grid-template-columns: 1fr;
+  }
+}
 }
