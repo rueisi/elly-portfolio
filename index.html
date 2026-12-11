@@ -3,98 +3,143 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elly Chen | 個人簡歷與作品集</title>
+  <title>Elly Chen | Portfolio & Resume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Great+Vibes&family=Noto+Sans+TC:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="navbar">
-    <div class="logo">ELLY.C</div>
+    <div class="logo">Elly Chen Studio</div>
     <nav>
-      <a href="#about">關於我</a>
-      <a href="#skills">技能</a>
-      <a href="#experience">經歷</a>
-      <a href="#projects">作品集</a>
+      <a href="#about">ABOUT</a>
+      <a href="#skills">SKILLS</a>
+      <a href="#experience">EXPERIENCE</a>
+      <a href="#projects">PROJECTS</a>
     </nav>
   </header>
 
-  <main class="container">
-    <!-- 個人資訊區塊 -->
-    <section id="about" class="hero">
-      <div class="hero-text">
-        <h1>陳叡莃 Elly Chen</h1>
-        <p class="subtitle">輔仁大學 醫學資訊與創新應用學士學位學程</p>
-        <p class="bio">熱衷於程式開發、數據分析與跨領域創新，致力於將資訊技術應用於智慧醫療與日常生活解決方案。</p>
-        <div class="contact-links">
-          <a href="mailto:your.email@example.com" class="btn">Email 聯絡我</a>
-          <a href="https://github.com/你的帳號" target="_blank" class="btn btn-outline">GitHub</a>
+  <main>
+    <!-- 個人資訊區塊（放：自己的大頭照 me.jpg） -->
+    <section id="about" class="hero-wrapper">
+      <div class="container hero">
+        <div class="hero-text">
+          <p class="eyebrow">MEDICAL INFORMATICS & INNOVATION</p>
+          <h1>Elevating Ideas through <span class="script-accent">Gentle</span> Precision</h1>
+          <p class="intro-name">陳叡莃 Elly Chen — 輔仁大學醫學資訊與創新應用學士學位學程</p>
+          <p class="bio">專注於數據分析、醫療資訊標準與前端開發的跨領域探索者，持有基礎語言設計 Python 3 專業合格人才認證，並具備大型活動公關贊助洽談與專案統籌經驗。</p>
+          <div class="contact-links">
+            <a href="mailto:ellychen1122@gmail.com" class="btn btn-rose">EMAIL ME →</a>
+            <a href="https://www.instagram.com/el_ly.cc/" target="_blank" rel="noopener noreferrer" class="btn btn-outline">IG @EL_LY.CC</a>
+            <a href="https://github.com/rueisi" target="_blank" rel="noopener noreferrer" class="btn btn-outline">GITHUB</a>
+          </div>
         </div>
-      </div>
-      <div class="hero-img">
-        <!-- 可替換為個人大頭貼或乾淨的極簡插畫 -->
-        <img src="https://api.dicebear.com/7.x/notionists/svg?seed=Elly" alt="Elly 個人頭像">
+        <div class="hero-img-frame">
+          <div class="oval-frame">
+            <img src="images/me.jpg" alt="Elly 個人大頭照">
+          </div>
+          <span class="sparkle top-right">✦</span>
+          <span class="sparkle bottom-left">✧</span>
+        </div>
       </div>
     </section>
 
-    <!-- 技能展示區 (此處將在 A/B Test 分支中替換為進度條或標籤雲) -->
+    <!-- 橫幅分隔帶 -->
+    <div class="accent-banner">
+      <span>PYTHON 3 CERTIFIED</span>
+      <span>•</span>
+      <span>JAVA OOP</span>
+      <span>•</span>
+      <span>PR & EVENT SPONSORSHIP</span>
+      <span>•</span>
+      <span>UI / WEB DESIGN</span>
+    </div>
+
+    <!-- 技能展示區 -->
     <section id="skills" class="section">
-      <h2>專業技能</h2>
-      <div class="skills-grid">
-        <div class="skill-tag">Python 數據分析 (NumPy / Pandas)</div>
-        <div class="skill-tag">Java 物件導向程式設計</div>
-        <div class="skill-tag">HTML5 / CSS3 響應式網頁</div>
-        <div class="skill-tag">Git / GitHub 版本控制</div>
-        <div class="skill-tag">Linux CLI 與網路封包分析</div>
-        <div class="skill-tag">跨領域溝通與社團專案統籌</div>
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">CAPABILITIES & CERTIFICATION</p>
+          <h2>Core <span class="script-accent">Skills</span> & Expertise</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-tag">Python 3 基礎語言設計認證 & 數據分析</div>
+          <div class="skill-tag">Java 物件導向程式設計</div>
+          <div class="skill-tag">HTML5 / CSS3 響應式網頁設計</div>
+          <div class="skill-tag">Git / GitHub 版本控制與協作</div>
+          <div class="skill-tag">企業贊助洽談 & 活動硬體場地統籌</div>
+          <div class="skill-tag">舞蹈教學編排 & 小論文研究撰寫</div>
+        </div>
       </div>
     </section>
 
-    <!-- 工作／經歷時間軸 -->
-    <section id="experience" class="section">
-      <h2>成長與經歷</h2>
-      <div class="timeline">
-        <div class="timeline-item">
-          <span class="date">2026.09 - 至今</span>
-          <h3>輔仁大學 醫學資訊與創新應用學士學位學程</h3>
-          <p>修習程式設計、應用統計與醫療資訊系統（HL7 / FHIR），並加入輔大熱舞社參與表演排練。</p>
+    <!-- 工作／經歷時間軸（涵蓋國中、高二、大一，並附上對應照片與獎狀） -->
+    <section id="experience" class="section section-mauve">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">MILESTONES</p>
+          <h2>Academic & <span class="script-accent">Leadership</span> Journey</h2>
         </div>
-        <div class="timeline-item">
-          <span class="date">2026.09</span>
-          <h3>2026 台灣創新技術博覽會 技術調研</h3>
-          <p>實地考察 AI 智慧疏花眼鏡與 AI 降噪助聽器，撰寫跨領域科技應用分析報告。</p>
-        </div>
-        <div class="timeline-item">
-          <span class="date">2023.09 - 2025.06</span>
-          <h3>南崁高中 韓流社（K-pop 社）幹部</h3>
-          <p>負責社團活動籌劃、舞蹈編排協調與團隊溝通管理，培養高抗壓與專案執行力。</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="date">2026.09 — PRESENT（大一）</span>
+            <h3>輔仁大學 醫學資訊與創新應用學士學位學程 & 熱舞社</h3>
+            <p>修習 Java 物件導向程式設計、應用統計與醫療資訊標準（HL7 / FHIR），並加入輔大熱舞社持續精進街舞表現。</p>
+          </div>
+          <div class="timeline-item">
+            <span class="date">2024.09 — 2025.08（高二）</span>
+            <h3>南崁高中 韓流社（K-pop 社）公關長兼教學長</h3>
+            <p>負責社團日常舞蹈教學與排練規劃，並於暑假主導籌辦獨立成果發表會——從全額外跑商業贊助籌措經費，到表演場地接洽、燈光音響硬體配置皆獨立統籌完成；高中期間亦完成小論文專題研究。</p>
+            <img src="images/dance.jpg" alt="高二暑假韓流社獨立成果發表表演照" class="item-img">
+          </div>
+          <div class="timeline-item">
+            <span class="date">國中時期</span>
+            <h3>Python 3 專業認證 & 閩南語朗讀競賽第三名</h3>
+            <p>國中階段即通過「基礎語言設計 Python 3 專業合格人才認證」，奠定程式邏輯基礎；同時參與閩南語朗讀比賽榮獲第三名，培養穩健的舞台與口語表達能力。</p>
+            <div class="cert-gallery">
+              <img src="images/python-cert.jpg" alt="基礎語言設計 Python 3 專業合格人才認證" class="item-img">
+              <img src="images/speech-award.jpg" alt="國中閩南語朗讀第三名獎狀" class="item-img">
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- 專案作品集展示 -->
     <section id="projects" class="section">
-      <h2>精選作品集</h2>
-      <div class="projects-grid">
-        <article class="card">
-          <h3>輔大校園智慧助手</h3>
-          <p class="role">角色分工：獨立開發與架構設計</p>
-          <p>整合 Java 與 Gemini API、本地端 RAG 技術，提供學分查詢、校園餐廳推薦與天氣連動通勤建議。</p>
-        </article>
-        <article class="card">
-          <h3>互動式科學計算機網頁</h3>
-          <p class="role">角色分工：前端開發與 Git 版本管理</p>
-          <p>具備基礎四則運算與三角函數、對數等進階功能的響應式網頁應用，完整實踐分支開發與合併流程。</p>
-        </article>
-        <article class="card">
-          <h3>臺南市無障礙之家入口意象設計</h3>
-          <p class="role">角色分工：空間概念發想與視覺提案</p>
-          <p>參與「設計這門事」公開徵選，結合通用設計理念與溫暖視覺語彙，打造友善共融的入口意象。</p>
-        </article>
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">SELECTED WORKS</p>
+          <h2>Creative & <span class="script-accent">Technical</span> Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <article class="card">
+            <div class="card-tag">01 / HIGH SCHOOL RESEARCH</div>
+            <h3>高中小論文專題研究</h3>
+            <p class="role">角色分工：題目發想、文獻查證與全文撰寫</p>
+            <p>從議題設定、資料蒐集到數據與論點統整，完整訓練學術寫作結構與邏輯論證能力。</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">02 / PYTHON & JAVA</div>
+            <h3>輔大校園生活智慧助手</h3>
+            <p class="role">角色分工：獨立開發與系統架構</p>
+            <p>結合程式邏輯與 AI 應用概念，協助學生查詢學分規定、校園餐飲與天氣連動通勤路線。</p>
+          </article>
+          <article class="card">
+            <div class="card-tag">03 / JUNIOR HIGH ADVOCACY</div>
+            <h3>寫信馬拉松人權聲援行動（國中時期）</h3>
+            <p class="role">角色分工：手寫聲援信撰寫與公益倡議（獲頒感謝狀）</p>
+            <p>國中時期參與國際特赦組織寫信馬拉松活動，透過實際書寫向全球人權受迫者傳遞支持與聲援力量，獲頒活動感謝狀。</p>
+            <img src="images/marathon-cert.jpg" alt="寫信馬拉松感謝狀" class="item-img">
+          </article>
+        </div>
       </div>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 Elly Chen. Built with HTML, CSS & GitHub Pages.</p>
+    <p>© 2026 Elly Chen • IG: @el_ly.cc • ellychen1122@gmail.com</p>
   </footer>
 </body>
 </html>
